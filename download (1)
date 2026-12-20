@@ -1,0 +1,38 @@
+# 构建产物（安装包通过 GitHub Releases 发布）
+dist/
+src/Falco.App/bin/
+src/Falco.App/obj/
+src/Falco.App/release/
+src/Falco.App/publish*/
+src/.git-falco-gui-archive/
+
+# 临时文件与本地预览
+*.log
+*.tmp
+.tmp-*
+.plist*.png
+preview-nav/
+preview-globe/
+
+# 私有文档（商业规划/竞品调研，仅本地不上库）
+迁移评估-GUI-CSharp.md
+《Windows Optimizer 全球开源竞品 Top 20 深度拆解》.md
+falco-workflow.md
+
+# 本地运行缓存
+Masterpieces/
+
+# 私有规划（未开源方案）
+iPhone/
+open-museum-mcp-main/
+falco_monitoring_components/
+
+# 未引用的原始素材
+falco.png
+falco logo.png
+
+# 旧版 PS 版 1.3.0 遗留（已被 Falco-CLI.ps1 取代）
+Falco.ps1
+Falco-Setup.iss
+FalcoLauncher.vbs
+Register-Shortcut.ps1

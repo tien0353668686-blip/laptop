@@ -1,0 +1,14 @@
+
+HP PC MASTER V2.0 – RAM SMART CENTER
+===================================
+- Added live RAM meter and progress bar.
+- Added optional automatic RAM monitoring with configurable threshold (75–95%) and interval (5–60 seconds).
+- Added an explicit allow-list for background applications that the user permits the app to close gracefully.
+- Automatic action uses CloseMainWindow only; no forced process termination. System-protected processes are excluded.
+- Added manual graceful optimization, process-management shortcuts, startup-management shortcut, and Task Manager shortcut.
+- Settings stored locally under %LOCALAPPDATA%\HPPCMaster\ram-settings.json.
+- Monitoring is paused when leaving the RAM page and resumes when the page is opened again.
+
+BUILD NOTE
+----------
+This source targets .NET 8 Windows Forms (win-x64). Build with the existing GitHub Actions workflow. A Windows build runner is required; this environment does not have the .NET SDK installed, so compilation was not executed here.

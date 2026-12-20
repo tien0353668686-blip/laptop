@@ -1,0 +1,26 @@
+HP PC MASTER 3.0 – SMART DISK ANALYZER
+
+Dọn dẹp ổ C được thiết kế lại:
+- Quét đệ quy toàn bộ C:\ và tất cả thư mục/file mà tài khoản hiện tại có quyền truy cập.
+- Bỏ qua junction/symlink/reparse point để tránh vòng lặp hoặc đi sang ổ khác.
+- Thống kê tổng dung lượng file đã phân tích, số file/thư mục, vị trí bị từ chối truy cập.
+- Tính dung lượng các thư mục tạm an toàn có thể xem xét dọn: Temp người dùng, Windows Temp, DirectX Shader Cache, CrashDumps.
+- Liệt kê tối đa 300 file lớn từ 100 MB trở lên, kèm cảnh báo dữ liệu cá nhân hoặc thành phần Windows/ứng dụng.
+- Dữ liệu cá nhân, Windows, Program Files, ProgramData và các file lớn không được chọn/xóa từ bảng.
+- Chỉ xóa nội dung thư mục Temp/cache đã chọn sau khi xác nhận; file đang dùng hoặc không đủ quyền được bỏ qua.
+- Có nút dừng quét và mở Windows Storage settings.
+- Giao diện mới nhiều màu, thẻ thống kê, bảng phân loại và trạng thái quét.
+
+Lưu ý kỹ thuật:
+- “Quét toàn bộ” nghĩa là duyệt mọi file/thư mục trên C: có thể truy cập; các vị trí bị Windows từ chối quyền sẽ được đếm và báo rõ.
+- Đây là công cụ phân tích và dọn vùng tạm, không phải trình gỡ cài đặt. Muốn gỡ ứng dụng phải dùng Windows Settings > Apps > Installed apps để chạy uninstaller chính thức.
+- Không tự xóa WinSxS, Windows Installer, System32, DriverStore, pagefile, hiberfil, Windows.old, Downloads hoặc tài liệu cá nhân.
+- Không có cách an toàn để xóa “mọi file rác” tự động mà không kiểm tra; mọi thao tác xóa đều cần người dùng xác nhận.
+
+HP PC MASTER 4.0 – SMART TOTAL OPTIMIZER (incremental source upgrade)
+- Added a dedicated One Click Optimizer page and dashboard entry point.
+- Added read-only CPU/RAM/system-drive assessment and recursive measurement of user TEMP and Windows TEMP.
+- Added conservative, confirmation-based cleanup limited to those TEMP roots; reparse points are not traversed and locked files are skipped.
+- Added Vietnamese recommendations and a plain-text assessment/cleanup report.
+- No automatic service disabling, forced process termination, personal-folder cleanup, or Windows component deletion.
+- Build/runtime verification is still required on Windows with .NET 8 SDK.

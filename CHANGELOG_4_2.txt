@@ -1,0 +1,15 @@
+HP PC MASTER 4.2 - STORAGE INTELLIGENCE
+
+1. Storage Analyzer layout now places User Profile scanning at the top.
+2. Added per-file delete action and multi-select delete. Direct deletion is limited to recognized user TEMP and INetCache files; personal files and app folders remain protected.
+3. Added application/AppData inventory: top-level folders in Local AppData, Roaming AppData, ProgramData, Program Files and Program Files (x86) are measured and shown as review-only entries.
+4. Added C: to another-drive transfer for selected personal folders (Desktop, Documents, Pictures, Videos, Downloads). Copies first, verifies total bytes and file count, and asks separately before deleting the original. AppData, Windows and installed application folders are blocked. Junctions/reparse points are rejected.
+5. Dashboard adds RAM donut, RAM/disk usage bars and live history line chart.
+6. One Click records RAM and C: free-space snapshots before/after the run and reports the difference.
+
+Safety notes:
+- Application folders must be removed with their official uninstaller; do not delete them from Storage Analyzer.
+- Windows Update and core Windows services are not disabled automatically.
+- Deep inventory can take time on large drives; it is read-only except for explicitly selected safe TEMP/cache files.
+
+Build status: source package prepared; not compiled in this environment (Windows/.NET SDK unavailable).

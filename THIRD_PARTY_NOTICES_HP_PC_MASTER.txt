@@ -1,0 +1,12 @@
+HP PC MASTER 5.0 – THIRD-PARTY NOTICES
+
+This application is based on the Falco project. The upstream LICENSE file is retained.
+Falco is distributed under GNU GPL version 3.0. Any distribution of modified binaries
+or source must comply with GPL-3.0, including providing corresponding source and
+preserving required copyright and license notices.
+
+LibreHardwareMonitor and bundled helper libraries retain their upstream notices in
+lib/LibreHardwareMonitor/NOTICE.txt and accompanying files. Do not remove those notices.
+
+The legacy HP PC MASTER 4.3 WinForms source is kept in migration/ for reference only.
+It is not compiled into the new WPF application.

@@ -1,0 +1,11 @@
+HP PC MASTER 4.0.1 - UI / SCAN / ONE CLICK PATCH
+
+- Added an always-visible ONE CLICK OPTIMIZER action. It performs a fresh assessment if needed, then asks before cleaning only recreatable user TEMP and Windows TEMP files.
+- Added optional launch-at-Windows-startup toggle under the current user's Run registry key. It only launches the app; it does not automatically clean or disable services.
+- Split C: maintenance into Quick Scan (TEMP/cache candidates) and Deep Scan (read-only disk inventory).
+- Moved scan state to the MainForm lifetime so a scan continues while the user navigates to other pages; last results are restored when returning.
+- Improved DataGridView wrapping, row sizing, column proportions and scrollbars to reduce overlapping text.
+- Added DPI autoscaling and adjusted cards/body widths for smaller content areas.
+- No Windows service is automatically disabled. Protected system processes remain protected.
+
+Build status: NOT VERIFIED in this environment. Build with the repository's GitHub Actions workflow before using the executable.

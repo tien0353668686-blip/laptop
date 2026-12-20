@@ -1,0 +1,12 @@
+HP PC MASTER 4.1 - DARK NEON / ONE CLICK MODES
+
+- Reworked the WinForms palette to a deep navy / cyan premium theme inspired by the supplied reference.
+- Applied dark surfaces and readable light text to shared cards, process/startup grids and cleanup results.
+- One Click Optimizer now exposes two mutually exclusive modes:
+  1) Normal: analyze CPU/RAM/disk and clean recreatable TEMP/cache files after confirmation.
+  2) Deep: same safe cleanup plus graceful-close requests only for non-system background processes without a main window, after confirmation.
+- Windows security, core processes, drivers and essential services remain protected. No Windows service is automatically disabled.
+- The primary OPTIMIZE NOW action is always visible on the One Click page.
+- Startup-with-Windows remains opt-in; launch does not automatically clean or terminate anything.
+
+Build status: source package prepared; compile/runtime validation must be completed by GitHub Actions on Windows.

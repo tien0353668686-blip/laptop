@@ -1,0 +1,16 @@
+HP PC MASTER 4.2 - HUONG DAN CAP NHAT
+
+GitHub path: HP_PC_MASTER/HPPCMaster/
+Replace MainForm.cs with this package's MainForm.cs. Keep OptimizerEngine.cs, Program.cs, HPPCMaster.csproj and app.manifest.
+
+Storage Analyzer:
+- QUÉT HỒ SƠ NGƯỜI DÙNG: scans Desktop, Documents, Pictures, Videos, Music and Downloads; files are review-only.
+- QUÉT ỨNG DỤNG / APPDATA: adds top-level folder size inventory for Local AppData, Roaming AppData, ProgramData and Program Files. These folder entries are review-only; uninstall apps using Windows Installed Apps.
+- Delete buttons are enabled only for recognized files under LocalAppData\Temp and LocalAppData\Microsoft\Windows\INetCache.
+- Transfer button only accepts user folders under Desktop/Documents/Pictures/Videos/Downloads. Select a destination on another drive. It copies first, verifies bytes and file count, then asks separately before deleting the source.
+
+Dashboard:
+- RAM donut chart, RAM/drive usage bars, and a rolling 30-sample line chart.
+- One Click appends before/after RAM and free-space readings. RAM may fluctuate due to Windows caching and background activity; interpret alongside available memory.
+
+No Windows service is disabled automatically. Do not manually delete Program Files, ProgramData or AppData folders to uninstall apps.
